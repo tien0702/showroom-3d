@@ -57,7 +57,9 @@
         "Chân ghế được sơn tĩnh điện chống rỉ sét",
         "Màu sắc tùy chọn",
         "Sản phẩm được thiết kế và sản xuất trực tiếp tại nhà sản xuất của NGỌC MINH"
-      ]
+      ],
+      "model3d": "/models/ba02.glb?v=mx7rwhqc",
+      "dimensions": null
     },
     {
       "code": "BA03",

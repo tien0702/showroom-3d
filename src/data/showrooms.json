@@ -110,22 +110,11 @@
           "rotationY": 0
         },
         {
-          "uid": "stu-02",
-          "sku": "NM-SF15",
-          "variant": "black",
+          "uid": "i_epz3cry",
+          "sku": "NM-BA02",
+          "variant": "grey",
           "position": [
-            0.5900000000000001,
-            1.6225787789949275
-          ],
-          "elevation": 0,
-          "rotationY": 90
-        },
-        {
-          "uid": "stu-03",
-          "sku": "NM-BA03",
-          "variant": "cream",
-          "position": [
-            0.75,
+            1.3,
             3.7
           ],
           "elevation": 0,
